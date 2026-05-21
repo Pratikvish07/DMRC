@@ -1,0 +1,28 @@
+export const AppColors = {
+  blue: '#00B4D8',
+  cyan: '#56DDF9',
+  lightBlue: '#EAF6FF',
+  darkBlue: '#007A96',
+  navy: '#061A33',
+  orange: '#FF6900',
+  white: '#FFFFFF',
+  accentPurple: '#7C3AED',
+  accentTeal: '#0EA5A4',
+  accentGreen: '#10B981',
+  accentRed: '#EF4444',
+  accentAmber: '#F97316',
+  gray50: '#F8FAFB',
+  gray100: '#F1F5F9',
+  gray200: '#E2E8F0',
+  gray300: '#CBD5E1',
+  gray600: '#475569',
+  gray800: '#1E293B',
+  black: '#0F172A',
+  glass: 'rgba(255,255,255,0.16)',
+  cardGlass: 'rgba(255,255,255,0.06)',
+  mutedText: '#94A3B8',
+  glassBorder: 'rgba(226,232,240,0.65)',
+  shadow: 'rgba(0, 0, 0, 0.08)',
+} as const;
+
+export type AppColorName = keyof typeof AppColors;
